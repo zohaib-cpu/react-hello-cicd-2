@@ -2,7 +2,7 @@
   "name": "hello-world-react",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://zohaib-cpu.github.io/hello-world-react",
+  "homepage": "https://zohaib-cpu.github.io/react-hello-cicd-2",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
